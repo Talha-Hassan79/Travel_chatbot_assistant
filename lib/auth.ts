@@ -19,7 +19,7 @@ export interface UserPreferences {
 const mockUsers: User[] = [
   {
     id: "user-1",
-    name: "John Doe",
+    name: "Laiba",
     email: "laiba@example.com",
     phone: "+1-555-0123",
     preferences: {
